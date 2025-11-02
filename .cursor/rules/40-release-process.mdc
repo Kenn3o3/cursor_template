@@ -1,0 +1,12 @@
+---
+description: Release and changelog conventions
+globs:
+  - "**"
+alwaysApply: false
+---
+- Use Conventional Commits for history.
+- SemVer: bump patch for fixes, minor for backward-compatible features, major for breaking changes.
+- For releases:
+  1) Compile changes since last tag into CHANGELOG.md.
+  2) Update package metadata versions.
+  3) Open a PR titled "release: vX.Y.Z" with a summary and test plan.

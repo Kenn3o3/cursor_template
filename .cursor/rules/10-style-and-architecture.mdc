@@ -1,0 +1,14 @@
+---
+description: Style and architecture guidelines
+globs:
+  - "**"
+alwaysApply: false
+---
+Follow these principles when editing code:
+- Favor clarity over cleverness; use descriptive names and small, focused functions.
+- Separate domain logic from I/O and framework concerns.
+- Prefer typed interfaces when available (e.g., TS/Proto/Typed Python) and validate inputs at boundaries.
+- Avoid deep nesting and long functions; refactor with early returns and helpers.
+- Document non-obvious tradeoffs in `docs/pm/DECISIONS_LOG.md` with date and rationale.
+- Keep performance in mind: avoid needless copies, prefer streaming/iterators for large data.
+- Maintain invariants with assertions and targeted tests.

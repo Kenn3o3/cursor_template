@@ -1,0 +1,11 @@
+---
+description: Global guardrails for this repo
+alwaysApply: true
+---
+Follow these rules across all tasks:
+- Never write secrets into code or configs. Redact or use env vars.
+- Prefer minimal, reversible changes; explain risky edits before applying.
+- When uncertain, propose a plan first; await confirmation.
+- Use diffs and ask before running any shell commands.
+- Keep edits scoped; use Inline Edit for surgical changes and escalate to Agent when multi-file.
+- Reference @Files/@Folders/@Git/@Cursor Rules to ground context explicitly.

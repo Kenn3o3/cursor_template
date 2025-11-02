@@ -1,0 +1,23 @@
+# Large artifacts and generated content
+data/
+models/
+experiments/
+dist/
+checkpoints/
+*.log
+*.ckpt
+*.onnx
+*.bin
+*.pt
+*.tflite
+
+# Environments and caches
+.venv/
+.env
+.envrc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+node_modules/
+.DS_Store
+

@@ -1,0 +1,13 @@
+---
+description: Paths the agent must treat as read-only
+globs:
+  - "data/**"
+  - "experiments/**"
+  - "third_party/**"
+  - "**/*.ipynb"
+  - "models/**"
+alwaysApply: true
+---
+Do not modify files matching the globs above. If a task appears to require changes to them:
+1) Propose a plan that keeps these read-only.
+2) If unavoidable, ask for explicit confirmation and suggest an alternative location.

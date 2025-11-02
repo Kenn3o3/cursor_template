@@ -1,0 +1,11 @@
+---
+description: Replication workflow for papers/models
+globs:
+  - "docs/research/**"
+  - "src/**"
+alwaysApply: false
+---
+- Ground on PAPER_NOTES_TEMPLATE.md and REPLICATION_TEMPLATE.md with @Files.
+- Create a new `docs/research/experiments/EXPERIMENT_<slug>/` folder per attempt.
+- Log environment, data versions, seeds, training curves, and deviations from the paper.
+- Prefer deterministic pipelines; record all configs.

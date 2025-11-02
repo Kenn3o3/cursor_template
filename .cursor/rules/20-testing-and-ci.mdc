@@ -1,0 +1,17 @@
+---
+description: Testing and CI conventions
+globs:
+  - "**"
+alwaysApply: false
+---
+Testing guidance:
+- Organize tests under `tests/` mirroring source structure; name with `_test` or `.test` suffix.
+- Prefer fast, deterministic unit tests; seed randomness and record seeds in logs.
+- Add focused regression tests for fixed bugs.
+- Do not rely on network by default; use fakes or fixtures.
+- Keep notebooks read-only; export results to `docs/research/` when needed.
+
+CI guidance:
+- Run lint + tests on PRs. Block merges on failures.
+- Cache dependencies across jobs to speed up runs.
+- Publish artifacts only from protected branches.
